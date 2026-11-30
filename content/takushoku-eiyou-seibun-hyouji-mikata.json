@@ -1,0 +1,12 @@
+{
+  "slug": "takushoku-eiyou-seibun-hyouji-mikata",
+  "title": "宅配食の栄養成分表示の見方｜カロリー・たんぱく質・食塩相当量を確認するコツ",
+  "title_has_site_suffix": true,
+  "description": "宅配食の栄養成分表示は、どこをどう見ればいいのか。表示が義務づけられている5項目の意味、1食分の数字の読み方、主食やみそ汁を足したときの考え方、サービス同士を比べるときの注意点を整理します。",
+  "canonical": "https://taka2813.github.io/takushoku-blog/takushoku-eiyou-seibun-hyouji-mikata.html",
+  "og_type": "article",
+  "jsonld": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"トップ\", \"item\": \"./index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"宅配食の栄養成分表示の見方｜カロリー・たんぱく質・食塩相当量を確認するコツ\"}]}</script>\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"宅配食の栄養成分表示の見方｜カロリー・たんぱく質・食塩相当量を確認するコツ\", \"description\": \"宅配食の栄養成分表示は、どこをどう見ればいいのか。表示が義務づけられている5項目の意味、1食分の数字の読み方、主食やみそ汁を足したときの考え方、サービス同士を比べるときの注意点を整理します。\", \"datePublished\": \"2026-12-04\", \"dateModified\": \"2026-12-04\", \"author\": {\"@type\": \"Organization\", \"name\": \"宅配食・ミールキット比較ナビ編集部\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"宅配食・ミールキット比較ナビ編集部\"}, \"mainEntityOfPage\": \"https://taka2813.github.io/takushoku-blog/takushoku-eiyou-seibun-hyouji-mikata.html\"}</script>\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"表示の数字はどれくらい正確なのですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"栄養成分表示は、分析値や計算値にもとづく値で、一定の幅（誤差）が認められています。実際の数字は多少前後することがあるため、目安として活用してください。\"}}, {\"@type\": \"Question\", \"name\": \"「糖質」と「炭水化物」は何が違いますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"炭水化物は、糖質と食物繊維を合わせた量です。糖質が別に表示されている場合は、炭水化物から食物繊維を引いた量として表示されていることが一般的です。\"}}, {\"@type\": \"Question\", \"name\": \"1食あたり何kcalを選べばいいですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"必要なエネルギー量は年齢・性別・活動量によって大きく異なります。一律の正解はないため、気になる方は医師や管理栄養士に相談してください。まずは主食を足した合計で、普段の食事と比べてみるのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"栄養成分表示はどこで確認できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くのサービスでは、公式サイトのメニュー詳細ページと、届いた商品のパッケージに表示されています。注文前に公式サイトで、届いたあとはパッケージで確認すると確実です。\"}}]}</script>",
+  "listed_on_index": true,
+  "in_sitemap": true,
+  "date": "2026-12-04"
+}
