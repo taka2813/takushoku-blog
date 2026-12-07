@@ -1,0 +1,12 @@
+{
+  "slug": "taipa-jisui-gaishoku-takushoku-hikaku",
+  "title": "タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理",
+  "title_has_site_suffix": true,
+  "description": "自炊・外食・フードデリバリー・ミールキット・冷凍宅配食・冷蔵惣菜を、お金ではなく「時間」で比較。献立決めから買い物、調理、片付け、ゴミ出しまで工程別の目安と、見落としがちな見えない時間、週単位の組み合わせ例を整理します。",
+  "canonical": "https://taka2813.github.io/takushoku-blog/taipa-jisui-gaishoku-takushoku-hikaku.html",
+  "og_type": "article",
+  "jsonld": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"トップ\", \"item\": \"./index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理\"}]}</script>\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理\", \"description\": \"自炊・外食・フードデリバリー・ミールキット・冷凍宅配食・冷蔵惣菜を、お金ではなく「時間」で比較。献立決めから買い物、調理、片付け、ゴミ出しまで工程別の目安と、見落としがちな見えない時間、週単位の組み合わせ例を整理します。\", \"datePublished\": \"2026-12-08\", \"dateModified\": \"2026-12-08\", \"author\": {\"@type\": \"Organization\", \"name\": \"宅配食・ミールキット比較ナビ編集部\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"宅配食・ミールキット比較ナビ編集部\"}, \"mainEntityOfPage\": \"https://taka2813.github.io/takushoku-blog/taipa-jisui-gaishoku-takushoku-hikaku.html\"}</script>\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"一番タイパがよい食事の手段はどれですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"手元の作業時間だけなら冷凍宅配食や冷蔵惣菜が短くなりやすい傾向です。ただ注文や冷凍庫整理などの見えない時間もあるため、どの工程が負担かで合う手段は変わります。\"}}, {\"@type\": \"Question\", \"name\": \"表の分数はどのくらい当てになりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"一般的な目安・編集部の想定例で、実測値ではありません。1週間ほど自分の食事時間をメモして比べてみるのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"ミールキットは時短になりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"調理は残るため、短くなるのは主に献立決めと買い物の時間です。平日は工程が少ない商品を選ぶと時間を読みやすくなります。\"}}, {\"@type\": \"Question\", \"name\": \"冷凍宅配食の注文や管理に手間はかかりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"メニュー選び、配送日の指定、冷凍庫への収納には時間がかかります。定期便を使う場合は、スキップや変更の締切を事前に必ず確認してください。\"}}]}</script>",
+  "listed_on_index": true,
+  "in_sitemap": true,
+  "date": "2026-12-08"
+}
