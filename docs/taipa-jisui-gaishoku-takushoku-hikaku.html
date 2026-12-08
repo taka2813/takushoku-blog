@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理 | 宅配食・ミールキット比較ナビ</title>
+<meta name="description" content="自炊・外食・フードデリバリー・ミールキット・冷凍宅配食・冷蔵惣菜を、お金ではなく「時間」で比較。献立決めから買い物、調理、片付け、ゴミ出しまで工程別の目安と、見落としがちな見えない時間、週単位の組み合わせ例を整理します。">
+<link rel="canonical" href="https://taka2813.github.io/takushoku-blog/taipa-jisui-gaishoku-takushoku-hikaku.html">
+<meta property="og:title" content="タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理 | 宅配食・ミールキット比較ナビ">
+<meta property="og:description" content="自炊・外食・フードデリバリー・ミールキット・冷凍宅配食・冷蔵惣菜を、お金ではなく「時間」で比較。献立決めから買い物、調理、片付け、ゴミ出しまで工程別の目安と、見落としがちな見えない時間、週単位の組み合わせ例を整理します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://taka2813.github.io/takushoku-blog/taipa-jisui-gaishoku-takushoku-hikaku.html">
+<meta property="og:site_name" content="宅配食・ミールキット比較ナビ">
+<meta property="og:image" content="https://taka2813.github.io/takushoku-blog/ogp.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://taka2813.github.io/takushoku-blog/ogp.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231d5b54'/%3E%3Crect x='20' y='20' width='60' height='60' rx='6' fill='none' stroke='%23f4f2eb' stroke-width='6'/%3E%3Cline x1='50' y1='20' x2='50' y2='80' stroke='%23f4f2eb' stroke-width='6'/%3E%3Cline x1='20' y1='50' x2='80' y2='50' stroke='%23f4f2eb' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://px.a8.net">
+<link rel="dns-prefetch" href="https://px.a8.net">
+<link rel="dns-prefetch" href="https://www10.a8.net">
+<link rel="dns-prefetch" href="https://www11.a8.net">
+<link rel="dns-prefetch" href="https://www12.a8.net">
+<link rel="dns-prefetch" href="https://www15.a8.net">
+<link rel="dns-prefetch" href="https://www16.a8.net">
+<link rel="dns-prefetch" href="https://www18.a8.net">
+<link rel="dns-prefetch" href="https://www20.a8.net">
+<link rel="dns-prefetch" href="https://www23.a8.net">
+<link rel="dns-prefetch" href="https://www25.a8.net">
+<style>
+/* 宅配食・ミールキット比較ナビ
+   「台所の食卓、夜8時」——温めるだけの食事を選ぶ人のための、静かな比較読み物。
+   暖かい紙の地色と墨色の本文＝温めた食事、ひとつだけの冷たい常磐色（ときわ）＝
+   冷凍のコールドチェーンと、リンク・表・CTA などの操作/構造。
+   見出しは明朝（編集部が確かめて選んでいる、という手仕事の含み）、本文はゴシック。 */
+
+:root {
+  --paper:    #f4f2ea;   /* 暖かい紙の白 */
+  --paper-2:  #efece2;   /* ひとつ沈めた紙（ヘッダー/フッター） */
+  --tint:     #e9e3d3;   /* 味噌/麦のうすい面（表の縞・目次・CTA） */
+  --line:     #d6cebb;   /* 罫線 */
+  --ink:      #2f271d;   /* 墨色（やや茶を含む） */
+  --ink-soft: #6a5f4f;   /* 副次テキスト */
+  --accent:   #1d5b54;   /* 常磐色（冷凍・操作・構造） */
+  --accent-2: #123f3a;   /* hover/active */
+  --warn:     #955521;   /* 広告表示ラベルのみに使う焦げ茶 */
+  --wrap: 42rem;
+  --gutter: 20px;
+  --mincho: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "YuMincho", "Yu Mincho", "BIZ UDPMincho", "Noto Serif JP", serif;
+  --gothic: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "BIZ UDPGothic", "Yu Gothic", "YuGothic", Meiryo, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--gothic);
+  font-size: 16px;
+  line-height: 1.85;
+  line-break: strict;
+  font-feature-settings: "palt" 0;
+  text-spacing-trim: space-first;
+}
+
+/* ---- 帯（サイト名だけ） ---- */
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-2);
+}
+.site-title {
+  display: block;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 13px var(--gutter);
+  font-family: var(--mincho);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.site-title:hover { color: var(--accent); }
+
+/* ---- 本文の器 ---- */
+main {
+  display: block;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 44px var(--gutter) 80px;
+}
+
+/* ---- 見出し ---- */
+h1 {
+  font-family: var(--mincho);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 1.36rem + 1.7vw, 2.2rem);
+  line-height: 1.44;
+  letter-spacing: 0.01em;
+  margin: 0 0 0.7em;
+  line-break: strict;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+h2 {
+  font-family: var(--mincho);
+  font-weight: 700;
+  font-size: 1.42rem;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  margin: 2.9em 0 1em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--line);
+}
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-right: 0.6em;
+  background: var(--accent);
+  vertical-align: 0.08em;
+}
+h3 {
+  font-weight: 700;
+  font-size: 1.08rem;
+  line-height: 1.6;
+  margin: 2.1em 0 0.6em;
+}
+h2[id], h3[id] { scroll-margin-top: 20px; }
+
+p { margin: 1.1em 0; }
+strong { font-weight: 700; color: var(--ink); }
+
+ul, ol { margin: 1.1em 0; padding-left: 1.4em; }
+li { margin: 0.5em 0; }
+li::marker { color: var(--accent); }
+
+blockquote {
+  margin: 1.9em 0;
+  padding: 0.1em 0 0.1em 1.1em;
+  border-left: 3px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+blockquote p { margin: 0.6em 0; }
+
+/* ---- リンク ---- */
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 38%, transparent);
+  transition: color 0.12s ease, text-decoration-color 0.12s ease;
+}
+a:hover { color: var(--accent-2); text-decoration-color: currentColor; }
+
+:where(a, button, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 1px;
+}
+
+img { max-width: 100%; height: auto; }
+
+/* ---- 記事メタ / パンくず ---- */
+.meta {
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  margin: 0.4em 0 0;
+}
+.breadcrumb {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin-bottom: 1.4em;
+}
+.breadcrumb a { color: var(--ink-soft); text-decoration: none; }
+.breadcrumb a:hover { color: var(--accent); text-decoration: underline; }
+
+/* ---- 広告表示ラベル ---- */
+.pr-notice {
+  display: inline-block;
+  margin: 0.5em 0 1.6em;
+  padding: 0.12em 0.6em;
+  font-size: 0.76rem;
+  color: var(--warn);
+  border: 1px solid color-mix(in srgb, var(--warn) 34%, var(--line));
+  border-radius: 2px;
+}
+
+/* ---- 目次 ---- */
+.toc {
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 15px 20px 16px;
+  margin: 1.9em 0 2.6em;
+  font-size: 0.9rem;
+}
+.toc-title {
+  font-family: var(--mincho);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.5em;
+}
+.toc ol { margin: 0; padding-left: 1.4em; }
+.toc li { margin: 0.3em 0; }
+.toc a { color: var(--ink); text-decoration: none; }
+.toc a:hover { color: var(--accent); text-decoration: underline; }
+
+/* ---- 表 ---- */
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.7em 0;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  -webkit-overflow-scrolling: touch;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+th, td {
+  padding: 10px 13px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+thead th {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+tbody tr:nth-child(even) { background: var(--tint); }
+tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 480px) {
+  th, td { padding: 8px 10px; }
+  table { font-size: 0.85rem; }
+}
+
+/* ---- こんな人向けバッジ ---- */
+.badge {
+  display: inline-block;
+  padding: 0.15em 0.55em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 2px;
+  white-space: nowrap;
+}
+.badge.alt { background: var(--warn); }
+
+/* ---- CTA（アフィリエイト訴求）---- */
+.aff-box {
+  margin: 2.1em 0;
+  padding: 18px 20px 20px;
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 2px;
+  font-size: 0.95rem;
+}
+.aff-box > strong {
+  display: block;
+  margin-bottom: 0.4em;
+  font-family: var(--mincho);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+.aff-box a {
+  text-decoration: none;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+.aff-box a:not(:has(img)) {
+  display: inline-block;
+  margin-top: 0.7em;
+  padding: 0.66em 1.15em;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 2px;
+}
+.aff-box a:not(:has(img)):hover { background: var(--accent-2); color: #fff; }
+.aff-box a:has(img) { display: inline-block; margin-top: 0.8em; }
+.aff-box img { border-radius: 2px; display: block; }
+
+/* ---- 関連記事 ---- */
+.related-articles {
+  margin: 3.2em 0 0;
+  padding-top: 1em;
+  border-top: 2px solid var(--ink);
+}
+.related-title {
+  font-family: var(--mincho);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.5em;
+  font-size: 1rem;
+}
+.related-articles ul { margin: 0; padding-left: 1.3em; }
+.related-articles li { margin: 0.4em 0; }
+.related-articles a { color: var(--ink); text-decoration: none; }
+.related-articles a:hover { color: var(--accent); text-decoration: underline; }
+
+/* ---- 情報源の注記 ---- */
+.source-note {
+  margin: 2.6em 0 0;
+  padding-top: 0.9em;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
+  line-height: 1.75;
+  color: var(--ink-soft);
+}
+
+/* ---- 表内の小さめCTAボタン ---- */
+.cta-cell { white-space: nowrap; }
+a.cta-sm {
+  display: inline-block;
+  padding: 0.4em 0.9em;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: background-color 0.12s ease;
+}
+a.cta-sm:hover { background: var(--accent-2); color: #fff; }
+
+/* ---- トップページ：リード＋目的ナビ＋記事索引 ---- */
+.lede {
+  font-size: 1.02rem;
+  color: var(--ink-soft);
+  line-height: 1.95;
+  margin: 0 0 2.4em;
+}
+.purpose-nav { margin: 0 0 3em; }
+.purpose-nav-label {
+  margin: 0 0 0.7em;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.purpose-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.purpose-nav li { margin: 0; flex: 1 1 7em; min-width: 6em; }
+.purpose-nav a {
+  display: block;
+  padding: 0.85em 0.7em;
+  text-align: center;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+.purpose-nav a:hover { background: var(--accent); color: #fff; }
+
+.article-list { margin: 0; padding: 0; list-style: none; }
+.article-list li {
+  margin: 0;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.article-list li:last-child { border-bottom: 1px solid var(--line); }
+.article-list a {
+  font-family: var(--mincho);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.55;
+}
+.article-list a:hover { color: var(--accent); text-decoration: underline; }
+.article-list p {
+  margin: 0.4em 0 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.article-list .meta { margin-top: 0.55em; }
+
+/* ---- フッター ---- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.8;
+  padding-block: 30px;
+}
+.site-footer > * {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+.site-footer .disclosure { margin-bottom: 0.7em; }
+.footer-nav a { color: var(--ink-soft); text-decoration: none; margin-right: 0.9em; }
+.footer-nav a:hover { color: var(--accent); text-decoration: underline; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+<meta name="google-site-verification" content="_rkcy_MqXZerAskMw8vsi0u6ahv1urkhrsamqVJ-8dY">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "./index.html"}, {"@type": "ListItem", "position": 2, "name": "タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理", "description": "自炊・外食・フードデリバリー・ミールキット・冷凍宅配食・冷蔵惣菜を、お金ではなく「時間」で比較。献立決めから買い物、調理、片付け、ゴミ出しまで工程別の目安と、見落としがちな見えない時間、週単位の組み合わせ例を整理します。", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "宅配食・ミールキット比較ナビ編集部"}, "publisher": {"@type": "Organization", "name": "宅配食・ミールキット比較ナビ編集部"}, "mainEntityOfPage": "https://taka2813.github.io/takushoku-blog/taipa-jisui-gaishoku-takushoku-hikaku.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "一番タイパがよい食事の手段はどれですか？", "acceptedAnswer": {"@type": "Answer", "text": "手元の作業時間だけなら冷凍宅配食や冷蔵惣菜が短くなりやすい傾向です。ただ注文や冷凍庫整理などの見えない時間もあるため、どの工程が負担かで合う手段は変わります。"}}, {"@type": "Question", "name": "表の分数はどのくらい当てになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "一般的な目安・編集部の想定例で、実測値ではありません。1週間ほど自分の食事時間をメモして比べてみるのがおすすめです。"}}, {"@type": "Question", "name": "ミールキットは時短になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "調理は残るため、短くなるのは主に献立決めと買い物の時間です。平日は工程が少ない商品を選ぶと時間を読みやすくなります。"}}, {"@type": "Question", "name": "冷凍宅配食の注文や管理に手間はかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "メニュー選び、配送日の指定、冷凍庫への収納には時間がかかります。定期便を使う場合は、スキップや変更の締切を事前に必ず確認してください。"}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XZKNELN26D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XZKNELN26D');</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-title" href="./index.html">宅配食・ミールキット比較ナビ</a>
+</header>
+<main><article>
+  <nav class="breadcrumb" aria-label="breadcrumb"><a href="./index.html">トップ</a><span> &gt; </span><span aria-current="page">タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理</span></nav>
+  <h1>タイパで比べる自炊・外食・宅配食｜1食にかかる時間を工程別に整理</h1>
+  <p class="meta">執筆: 宅配食・ミールキット比較ナビ編集部 ／ 公開日: 2026-12-08 ／ 更新日: 2026-12-08</p>
+  <p class="pr-notice">※本記事はアフィリエイト広告を含みます</p>
+  <nav class="toc"><p class="toc-title">目次</p><ol><li><a href="#t1">食事のタイパは「工程」に分けると見えてくる</a></li><li><a href="#t2">工程別に比べる：1食にかかる時間の目安</a></li><li><a href="#t3">見落としがちな「見えない時間」</a></li><li><a href="#t4">手段別の時間の特徴と向いている人</a></li><li><a href="#t5">浮いた時間で何をしたいかから逆算する</a></li><li><a href="#t6">週単位の組み合わせ例</a></li><li><a href="#t7">タイパを追いすぎないための注意点</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#matome">まとめ</a></li></ol></nav>
+<p>19時に帰宅し、スーパーに寄って、作って、食べて、洗って、気づけば21時過ぎ。調理そのものは30分ほどでも、前後の作業を合わせると夕食に1時間半近くかかっていた、という平日は珍しくありません。</p>
+<p>この記事では、お金ではなく<strong>時間（タイパ）</strong>を軸に、自炊・外食・フードデリバリー・ミールキット・冷凍宅配食・冷蔵惣菜を工程ごとに比べます。費用面は「<a href="takushoku-cost-hikaku.html">宅配食・自炊・外食のコストを徹底比較</a>」で整理しています。記事中の分数は<strong>一般的な目安・編集部の想定例</strong>で、料理の腕前や店までの距離、家族の人数によって大きく変わります。</p>
+<div class="point-box"><p class="point-title">この記事の要点</p><ul><li>食事の時間は<strong>献立決め・買い物・調理・待ち時間/移動・片付け・ゴミ出し</strong>に分けると比べやすい</li><li>献立を考える、在庫を把握する、注文する、冷凍庫を整理するといった<strong>「見えない時間」</strong>も負担になる</li><li>冷凍宅配食は手元の作業が短い一方、注文と冷凍庫の管理に時間がかかる</li><li>「浮いた時間で何をしたいか」から逆算し、<strong>週単位で手段を組み合わせる</strong>と無理がない</li></ul></div>
+<blockquote><p>持病や食事制限がある方、妊娠中・産後の方、ご家族の介護食を検討している方は、時間の都合だけで食事内容を決めず、医師・管理栄養士・助産師・地域包括支援センターなどに相談してください。この記事は時間の使い方に関する一般的な情報です。</p></blockquote>
+<h2 id="t1">食事のタイパは「工程」に分けると見えてくる</h2>
+<p>「自炊は時間がかかる」「宅配食は早い」と大まかに言われますが、時間がかかる場所は手段ごとに違います。この記事では1食を次の6工程に分けます。</p>
+<ol>
+<li><strong>献立決め</strong>：何を食べるか決める（店選び・アプリでのメニュー選びも含む）</li>
+<li><strong>買い物</strong>：スーパーへの往復とレジ待ち</li>
+<li><strong>下ごしらえ・調理</strong>：洗う、切る、加熱する、盛り付ける</li>
+<li><strong>待ち時間・移動</strong>：店までの移動、提供や配達を待つ時間</li>
+<li><strong>片付け</strong>：食器・鍋・調理台を洗って拭く</li>
+<li><strong>ゴミ出し</strong>：容器や包装の分別と搬出</li>
+</ol>
+<p>分けてみると「調理は速いが片付けが重い」「調理はゼロでも移動が長い」といった違いが見えます。重い工程がわかれば、そこだけ外に任せる選び方ができます。</p>
+<h2 id="t2">工程別に比べる：1食にかかる時間の目安</h2>
+<p>1人分の平日の夕食を想定した目安です。同じ手段でも内容によって大きく前後します。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr><th>工程</th><th>自炊</th><th>外食</th><th>フードデリバリー</th><th>ミールキット</th><th>冷凍宅配食</th><th>冷蔵惣菜</th></tr>
+</thead>
+<tbody>
+<tr><td>献立決め</td><td>5〜15分</td><td>3〜10分（店選び）</td><td>5〜15分（アプリで選ぶ）</td><td>ほぼ0分（届いた中から選ぶ）</td><td>ほぼ0分（届いた中から選ぶ）</td><td>ほぼ0分</td></tr>
+<tr><td>買い物</td><td>15〜30分（まとめ買いなら1回あたり）</td><td>0分</td><td>0分</td><td>0分（受け取りのみ）</td><td>0分（受け取りのみ）</td><td>0分（受け取りのみ）</td></tr>
+<tr><td>下ごしらえ・調理</td><td>20〜40分</td><td>0分</td><td>0分</td><td>10〜25分</td><td>5〜10分（レンジ加熱）</td><td>0〜5分（盛り付け・温め）</td></tr>
+<tr><td>待ち時間・移動</td><td>ほぼ0分</td><td>20〜40分（往復＋待ち）</td><td>20〜50分（配達待ち）</td><td>ほぼ0分</td><td>ほぼ0分</td><td>ほぼ0分</td></tr>
+<tr><td>片付け</td><td>10〜20分</td><td>0分</td><td>3〜5分</td><td>5〜15分</td><td>1〜3分</td><td>3〜10分</td></tr>
+<tr><td>ゴミ出し（1食換算）</td><td>1〜2分</td><td>0分</td><td>2〜3分</td><td>2〜3分</td><td>1〜3分</td><td>1〜2分</td></tr>
+<tr><td>手が離せない時間の合計（目安）</td><td><strong>50〜110分</strong></td><td><strong>25〜50分</strong></td><td><strong>10〜25分</strong>（待ち時間は別の作業に使える）</td><td><strong>20〜45分</strong></td><td><strong>7〜16分</strong></td><td><strong>4〜17分</strong></td></tr>
+</tbody>
+</table></div>
+<p>デリバリーは配達待ちの間に入浴や家事ができるため、手が離せない時間は短めです。外食は調理と片付けがゼロでも、移動と待ちで30分前後はかかります。冷凍宅配食と冷蔵惣菜は手元の作業が最も短いグループですが、表に出てこない時間もあります。</p>
+<h2 id="t3">見落としがちな「見えない時間」</h2>
+<p>キッチンに立つ以外にも、食事のために頭と手を使う時間があります。</p>
+<ul>
+<li><strong>献立を考える（自炊）</strong>：1回は数分でも毎日積み上がります。詳しくは「<a href="kondate-tsukare-takushoku.html">献立を考えるのに疲れたら</a>」で扱っています。</li>
+<li><strong>在庫管理（自炊）</strong>：冷蔵庫の残りと賞味期限を見て使う順番を組む時間。</li>
+<li><strong>注文作業（デリバリー・宅配食・ミールキット）</strong>：メニュー選び、配送日の指定、定期便のスキップ締切の確認。</li>
+<li><strong>冷凍庫整理（冷凍宅配食）</strong>：届いた箱を開けて収め、すき間をつくるために並べ替える時間。</li>
+</ul>
+<p>冷凍宅配食は、注文と収納に月に数回まとまった時間が要ります。質問に答えるだけでメニューが決まる仕組みや、毎回選ばなくても届く定期便は、この時間を減らす助けになります。</p>
+<h2 id="t4">手段別の時間の特徴と向いている人</h2>
+<ul>
+<li><strong>自炊</strong>：時間は最もかかるが、味や量を自分で決められる。<strong>料理が気分転換になる人</strong>向き。</li>
+<li><strong>外食</strong>：調理と片付けがゼロ。<strong>移動を散歩代わりにできる人</strong>向き。</li>
+<li><strong>フードデリバリー</strong>：待ち時間を家事に回せる。<strong>「今日は何もしたくない日」の手段</strong>に。ネットスーパーとの使い分けは「<a href="takushoku-netsuper-delivery-tsukaiwake.html">宅配食・ネットスーパー・フードデリバリーの違いは？</a>」を参考に。</li>
+<li><strong>ミールキット</strong>：献立決めと買い物がなくなり、調理は残る。<strong>作るのは好きだが考えるのと買うのは省きたい人</strong>向き。</li>
+<li><strong>冷凍宅配食</strong>：温めるだけで片付けも少ない。<strong>平日夜の時間を最優先したい人</strong>向き。</li>
+<li><strong>冷蔵惣菜</strong>：器に移せばすぐ出せる。<strong>冷凍庫の空きが少ない人</strong>向き。</li>
+</ul>
+<p>献立を選ぶ時間まで減らしたいなら、編集部が公式サイトで確認した範囲では<strong>DELIPICKS</strong>が候補です。好みや栄養素についての簡単な質問に答えると、150種類以上のメニューから自分向けのBOXが届き、レンジで温めるだけ。ミシュラン経験シェフ監修で、定期購入なら初回2,000円OFFのキャンペーンがあります（条件は公式サイトで確認を）。</p>
+<div class="aff-box">
+<strong>献立選びの時間も減らしたいなら：DELIPICKS</strong><br>
+質問に答えると自分向けのBOXが届く冷凍宅配食。レンジで温めるだけです。<br><br>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BC737+EFRFW2+4WD6+61RI9" rel="nofollow">
+<img border="0" width="300" height="250" alt="DELIPICKS" src="https://www25.a8.net/svt/bgt?aid=260909539873&wid=001&eno=01&mid=s00000022857001006000&mc=1" style="max-width:100%; height:auto; border-radius:8px;" loading="lazy" decoding="async"></a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BC737+EFRFW2+4WD6+5ZMCH" alt=""><br>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BC737+EFRFW2+4WD6+60WN6" rel="nofollow">おうちで高級レストランの味「DELIPICKS」を見る</a>
+<img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BC737+EFRFW2+4WD6+60WN6" alt="">
+</div>
+<p>調理は残してよいので献立と買い物だけ手放したいなら、ミールキットとスープの<strong>GREEN SPOON</strong>があります。野菜を主役にした個別最適レシピで、カロリー・栄養成分が明示されています。調理工程は商品により異なるため、平日は工程の少ないものを選ぶと時間を読みやすくなります。</p>
+<div class="aff-box">
+<strong>作る楽しみは残して考える手間を減らす：GREEN SPOON</strong><br>
+野菜が主役のミールキット・スープ。献立と買い物の時間を省けます。<br><br>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BC737+EGCVHU+4H72+63H8H" rel="nofollow">
+<img border="0" width="300" height="250" alt="GREEN SPOON" src="https://www23.a8.net/svt/bgt?aid=260909539874&wid=001&eno=01&mid=s00000020891001024000&mc=1" style="max-width:100%; height:auto; border-radius:8px;" loading="lazy" decoding="async"></a>
+<img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BC737+EGCVHU+4H72+63H8H" alt=""><br>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BC737+EGCVHU+4H72+67C4I" rel="nofollow">野菜たっぷりミールキット「GREEN SPOON」を見る</a>
+</div>
+<h2 id="t5">浮いた時間で何をしたいかから逆算する</h2>
+<p>「とにかく短く」を目標にすると、どの手段でも物足りなさが残ります。先に<strong>浮いた時間を何に使いたいか</strong>を決めておきましょう。</p>
+<ul>
+<li><strong>平日夜に30分、子どもの宿題を見たい</strong>：調理も片付けも減る冷凍宅配食や冷蔵惣菜を週3日ほど。</li>
+<li><strong>寝る前に1時間勉強したい</strong>：献立決めと買い物を手放すだけでも時間が生まれやすくなります。</li>
+<li><strong>冬の洗い物を減らしたい</strong>：片付けが短い手段を優先。方法は「<a href="fuyu-araimono-herasu-takushoku.html">冬の洗い物がつらい人へ</a>」で紹介しています。</li>
+<li><strong>週末は料理を楽しみたい</strong>：平日は手元の作業が短い手段、週末は自炊と役割を分けます。</li>
+</ul>
+<h2 id="t6">週単位の組み合わせ例</h2>
+<p>平日5日の夕食を想定した一例です。生活リズムに合わせて調整してください。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr><th>パターン</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>向いている人</th></tr>
+</thead>
+<tbody>
+<tr><td>平日ほぼおまかせ型</td><td>冷凍宅配食</td><td>冷凍宅配食</td><td>自炊（簡単なもの）</td><td>冷凍宅配食</td><td>外食</td><td><strong>平日の夜をまとめて空けたい人</strong></td></tr>
+<tr><td>週の後半だけ頼る型</td><td>自炊（週末の買い物分）</td><td>自炊</td><td>ミールキット</td><td>冷凍宅配食</td><td>冷蔵惣菜</td><td><strong>疲れが溜まる週後半を軽くしたい人</strong></td></tr>
+<tr><td>料理は残す型</td><td>ミールキット</td><td>自炊</td><td>ミールキット</td><td>自炊</td><td>デリバリー</td><td><strong>作るのは好きだが献立に疲れている人</strong></td></tr>
+</tbody>
+</table></div>
+<p>冷凍宅配食の届く日と自炊の買い物日をずらすと、冷凍庫と冷蔵庫が同時にいっぱいになるのを防げます。送料や配送頻度は<a href="takushoku-hikaku.html">宅配食サービスの比較記事</a>で確認しておくと計画しやすくなります。</p>
+<h2 id="t7">タイパを追いすぎないための注意点</h2>
+<ul>
+<li><strong>「早く食べ終える」を目標にしない</strong>：減らしたいのは準備と片付けで、食べる時間や会話ではありません。</li>
+<li><strong>栄養の偏りに気をつける</strong>：同じメニューが続くと飽きやすく偏りがちです。野菜やたんぱく質が足りない日は一品足しましょう。</li>
+<li><strong>罪悪感を持ちすぎない</strong>：博報堂生活総合研究所「食に関する生活者調査2026」（2026年3月実施、20〜69歳1,500人）では、冷凍食品を温めたものを「手料理」と答えた人が40.7%でした。気持ちの整理は「<a href="tejikan-zaiakukan-takushoku.html">宅配食・時短ごはんへの罪悪感をなくす考え方</a>」も参考に。</li>
+<li><strong>手間をかける日も残す</strong>：鍋を囲む日や誕生日など、時間をかけること自体に意味がある食事は残しておくと満足感が保てます。</li>
+</ul>
+<h2 id="faq">よくある質問</h2>
+<p><strong>Q. 一番タイパがよい食事の手段はどれですか？</strong>
+A. 手元の作業時間だけなら冷凍宅配食や冷蔵惣菜が短くなりやすい傾向です。ただ注文や冷凍庫整理などの見えない時間もあるため、どの工程が負担かで合う手段は変わります。</p>
+<p><strong>Q. 表の分数はどのくらい当てになりますか？</strong>
+A. 一般的な目安・編集部の想定例で、実測値ではありません。1週間ほど自分の食事時間をメモして比べてみるのがおすすめです。</p>
+<p><strong>Q. ミールキットは時短になりますか？</strong>
+A. 調理は残るため、短くなるのは主に献立決めと買い物の時間です。平日は工程が少ない商品を選ぶと時間を読みやすくなります。</p>
+<p><strong>Q. 冷凍宅配食の注文や管理に手間はかかりますか？</strong>
+A. メニュー選び、配送日の指定、冷凍庫への収納には時間がかかります。定期便を使う場合は、スキップや変更の締切を事前に必ず確認してください。</p>
+<h2 id="matome">まとめ</h2>
+<p>食事のタイパは、献立決め・買い物・調理・待ち時間/移動・片付け・ゴミ出しに分けると比べやすくなります。冷凍宅配食や冷蔵惣菜は手元の作業が短く、ミールキットは献立と買い物を、外食やデリバリーは調理と片付けを手放せます。見えない時間も含めて考え、「浮いた時間で何をしたいか」から逆算して、重い工程だけを任せる組み合わせを探してみてください。</p>
+<div class="aff-box">
+<strong>宅配食サービスをまとめて比べる</strong><br>
+冷凍・冷蔵・ミールキットの違いや送料・契約タイプを横並びで確認できます。<br>
+<a href="takushoku-hikaku.html">主要サービスの比較表を見る</a>
+</div>
+<p class="source-note">この記事は、各サービスの公式サイト・利用規約・料金ページなどの公開情報をもとに、編集部が作成・更新しています。実際に利用した体験に基づくレビューではありません。価格・キャンペーン・提供条件は変更されることがあるため、申し込み前に必ず各公式サイトで最新情報をご確認ください。</p>
+    <nav class="related-articles"><p class="related-title">関連記事</p><ul><li><a href="takushoku-cost-hikaku.html">宅配食・自炊・外食のコストを徹底比較｜家計目線でどれが本当にお得か</a></li><li><a href="kondate-tsukare-takushoku.html">献立を考えるのに疲れたら｜毎日の「何作ろう」を宅配食・ミールキットで減らす方法</a></li><li><a href="takushoku-netsuper-delivery-tsukaiwake.html">宅配食・ネットスーパー・フードデリバリーの違いは？費用と手間で使い分ける</a></li></ul></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <p class="disclosure">当サイトは複数のアフィリエイトプログラム（Amazonアソシエイト、楽天アフィリエイト、A8.net等）を利用し、商品・サービスの紹介から収益を得ています。</p>
+  <nav class="footer-nav"><a href="privacy-policy.html">プライバシーポリシー</a> | <a href="about.html">運営者情報・お問い合わせ</a></nav>
+  <p>&copy; 2026 宅配食・ミールキット比較ナビ</p>
+</footer>
+</body>
+</html>
