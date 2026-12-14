@@ -9,6 +9,7 @@
   "_note": "google_analytics_id に測定ID(G-XXXXXXXXXX)を入れて build すると全ページに GA4 タグが入る。pages の順序は sitemap.xml の出力順。",
   "pages": [
     { "slug": "index",                     "listed_on_index": false, "in_sitemap": true },
+    { "slug": "nenmatsu-nenshi-shigoto-shokuji", "listed_on_index": true, "in_sitemap": true, "date": "2026-12-14" },
     { "slug": "haishoku-jichitai-minkan-chigai", "listed_on_index": true, "in_sitemap": true, "date": "2026-12-13" },
     { "slug": "takushoku-hajimedoki-timing", "listed_on_index": true, "in_sitemap": true, "date": "2026-12-12" },
     { "slug": "hitorioya-yuushoku-takushoku", "listed_on_index": true, "in_sitemap": true, "date": "2026-12-11" },
