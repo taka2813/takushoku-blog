@@ -1,0 +1,12 @@
+{
+  "slug": "takushoku-souryou-osaeru",
+  "title": "宅配食の送料を抑えるには？1食あたりの実質価格で比べる頼み方",
+  "title_has_site_suffix": true,
+  "description": "宅配食の送料を「送料÷届く食数」で1食あたりに直して比べる考え方を、計算例と主なサービスの送料の傾向とともに解説。申し込み前の確認ポイント、まとめ買い・定期便・再配達回避など送料を抑える頼み方と、冷凍庫容量との兼ね合いを整理します。",
+  "canonical": "https://taka2813.github.io/takushoku-blog/takushoku-souryou-osaeru.html",
+  "og_type": "article",
+  "jsonld": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"トップ\", \"item\": \"./index.html\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"宅配食の送料を抑えるには？1食あたりの実質価格で比べる頼み方\"}]}</script>\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"宅配食の送料を抑えるには？1食あたりの実質価格で比べる頼み方\", \"description\": \"宅配食の送料を「送料÷届く食数」で1食あたりに直して比べる考え方を、計算例と主なサービスの送料の傾向とともに解説。申し込み前の確認ポイント、まとめ買い・定期便・再配達回避など送料を抑える頼み方と、冷凍庫容量との兼ね合いを整理します。\", \"datePublished\": \"2026-12-20\", \"dateModified\": \"2026-12-20\", \"author\": {\"@type\": \"Organization\", \"name\": \"宅配食・ミールキット比較ナビ編集部\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"宅配食・ミールキット比較ナビ編集部\"}, \"mainEntityOfPage\": \"https://taka2813.github.io/takushoku-blog/takushoku-souryou-osaeru.html\"}</script>\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"送料無料のサービスのほうが必ず安いですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"必ずしもそうとは限りません。表示価格と送料を合わせた「1食あたりの実質価格」で比べることが大切です。\"}}, {\"@type\": \"Question\", \"name\": \"送料は住んでいる地域で変わりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"地域によって送料が変わるサービスがあります。また、離島など一部の地域は配送対象外のこともあるため、郵便番号で確認しましょう。\"}}, {\"@type\": \"Question\", \"name\": \"定期便にすると送料は安くなりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"定期便のほうが送料が安く設定されているサービスもありますが、すべてではありません。解約やスキップの条件も合わせて確認してください。\"}}, {\"@type\": \"Question\", \"name\": \"自炊と比べると、送料込みでも宅配食は高いですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"食材費だけで比べると自炊のほうが安いことが多いですが、買い物や調理の時間、食材の余りも含めて考えると見え方が変わります。詳しくは「宅配食・自炊・外食のコストを徹底比較」で整理しています。\"}}, {\"@type\": \"Question\", \"name\": \"置き配にすれば送料は安くなりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"置き配を選んでも送料自体は変わらないことが多いですが、再配達を減らせるため受け取りの手間は軽くなります。冷凍品を置き配できる条件や時間はサービスごとに異なるので、公式サイトで確認してください。\"}}]}</script>",
+  "listed_on_index": true,
+  "in_sitemap": true,
+  "date": "2026-12-20"
+}
